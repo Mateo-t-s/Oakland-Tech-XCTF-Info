@@ -1,0 +1,58 @@
+.backgroundPurpleD {
+    background-color: #800080;
+}
+
+.borderPurpleD {
+    border-color: #800080;
+    border-radius: 0.25rem;
+    border-style: solid;
+    border-width: 0.5rem;
+}
+
+.backgroundPurpleL {
+    background-color: #D8BFD8;
+}
+
+.borderPurpleL {
+    border-color: #D8BFD8;
+    border-radius: 0.25rem;
+    border-style: solid;
+    border-width: 0.5rem;
+}
+
+.backgroundYellow {
+    background-color: #FFEEAC;
+}
+
+.borderYellow {
+    border-color: #FFEEAC;
+    border-radius: 0.25rem;
+    border-style: solid;
+    border-width: 0.5rem;
+}
+
+.backgroundBlack {
+    background-color: #000000;
+}
+
+.borderBlack {
+    border-color: #000000;
+    border-radius: 0.25rem;
+    border-style: solid;
+    border-width: 0.5rem;
+}
+
+.backgroundWhite {
+    background-color: #FFFFFF;
+}
+
+.borderWhite {
+    border-color: #FFFFFF;
+    border-radius: 0.25rem;
+    border-style: solid;
+    border-width: 0.5rem;
+}
+
+.clear {
+    opacity: 0.5;
+}

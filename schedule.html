@@ -4,48 +4,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Schedule Wireframe</title>
+    <title>Schedule</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
 </head>
 
-<body class="py-4">
+<body
+    style="background-image: linear-gradient(rgba(20, 12, 38, 0.58), rgba(20, 12, 38, 0.58)), url('Images/original.jpeg'); background-size: cover; background-position: center; background-attachment: fixed;">
+
+    <nav class="navbar navbar-dark bg-dark px-3 mb-4">
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+            <span class="d-inline-flex align-items-center justify-content-center rounded-circle  fw-bold"
+                style="width: 42px; height: 42px; font-size: 1.1rem; background-color: purple; border-style: solid; border-color: rgba(255, 255, 0, 0.766); color: rgba(255, 255, 0, 0.766); letter-spacing: -1px;">OT</span>
+            <span>XC & TF</span>
+        </a>
+        <ul class="navbar-nav flex-row flex-wrap gap-3">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="joinus.html">Join us</a></li>
+            <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+        </ul>
+    </nav>
 
     <div class="container">
 
-        <div class="row mb-4">
-            <div class="col-12">
-                <div class="box py-5 text-center">Our schedule</div>
+        <header class="row mb-4 backgroundWhite borderYellow">
+            <div class="col-12 text-center p-2">
+                <h1 class="h3 h2-md m-0 fw-bold">Meet Schedule</h1>
             </div>
-        </div>
+        </header>
 
-        <div class="row g-3 mb-4">
-            <div class="col-12 col-md-4">
-                <div class="box">
-                    Invitational schedule
-                </div>
+        <div class="row">
+            <div class="col-6 backgroundWhite borderPurpleL rounded-3" style="border-width: 5px;">
+                <h6>League Meet Schedule:</h6>
+                <ul>
+                    <li>OAL Kickoff Meet - Wed, Sep 2 @ Skyline High School</li>
+                    <li>OAL Meet #2 - Wed, Sep 16 @ Skyline High School</li>
+                    <li>OAL Meet #4 - Wed, Oct 21 @ Point Pinole Regional Park</li>
+                    <li>Oakland City Finals/JV Championship - Wed, Nov 4 @ MLK Reginonal Shoreline</li>
+                </ul>
             </div>
-            <div class="col-12 col-md-2">
-                <div class="box">
-                    Meet pictures
-                </div>
-            </div>
-            <div class="col-12 col-md-4">
-                <div class="box">
-                    League schedule
-                </div>
-            </div>
-            <div class="col-12 col-md-2">
-                <div class="box">
-                    Meet pictures
-                </div>
+
+            <div class="col-6 backgroundBlack rounded-3"
+                style="color:white; border-style: solid; border-width: 5px; border-radius: 0.5rem; border-color: rgb(73, 7, 73)">
+                <h6>Invitational Meet Schedule:</h6>
+                <ul>
+                    <li>Lowell Invitational - Sat, Sep 12 @ Golden Gate Park</li>
+                    <li>Farmer Invitational - Sat, Sep 19 @ Hayward High School</li>
+                    <li>Wildcat Forward Motion Invitational - Sat, Oct 10 @ Dougherty Valley High School</li>
+                    <li>Haystack Tune-Up - Sat, Oct 24 @ Hayward High School</li>
+                </ul>
             </div>
         </div>
 
         <div class="row mb-3"></div>
-        <div class="box py-4 text-center">Explain meet types</div>
+        <div class="card border border-2 py-4 text-center backgroundPurpleL borderPurpleL">
+            League meets are held between OAL member teams. Invitational meets are larger and attract more teams in the
+            region and are more competetive.
+        </div>
 
-        <div class="row">
-            <div class="box py-4 text-center">Championship schedule</div>
+        <div class="row backgroundPurpleD rounded-3 borderPurpleD mt-4 mb-4" style="border-width: 5px;">
+            <h3>CIF Oakland XC Championship: Nov 18 @ Point Pinole Regional Park</h3>
         </div>
 
     </div>
